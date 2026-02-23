@@ -1,0 +1,5 @@
+login_users:
+  standard:
+    username: standard_user
+  invalid:
+    username: invalid_user_123
